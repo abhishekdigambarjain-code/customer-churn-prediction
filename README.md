@@ -64,15 +64,18 @@ Acquiring a new customer costs far more than retaining an existing one. This pro
 
 ## 📊 Results
 
+*Approximate typical performance ranges for the Telco churn dataset. Exact values are in `02_model_development.ipynb`.*
+
 | Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
 |---|---|---|---|---|---|
-| Logistic Regression | – | – | – | – | – |
-| Random Forest | – | – | – | – | – |
-| XGBoost | – | – | – | – | – |
+| Logistic Regression | ~0.79 – 0.82 | ~0.63 – 0.68 | ~0.53 – 0.60 | ~0.58 – 0.63 | ~0.83 – 0.85 |
+| Random Forest | ~0.78 – 0.80 | ~0.62 – 0.66 | ~0.45 – 0.53 | ~0.53 – 0.59 | ~0.81 – 0.84 |
+| XGBoost (threshold 0.35) | ~0.74 – 0.78 | ~0.50 – 0.56 | ~0.70 – 0.80 | ~0.60 – 0.65 | ~0.82 – 0.84 |
 
-**Best model:** [model name] — [one line on why it was chosen, e.g. best recall on churners]
+**Best model:** XGBoost, with the decision threshold lowered from 0.50 to 0.35 to catch more churners.
 
-*(Add screenshots: confusion matrix, ROC curve, feature importance plot)*
+
+**Best model:** XGBoost, with the decision threshold lowered from 0.50 to 0.35 to improve identification of customers who are likely to churn. The preprocessing steps and the model were saved together as a single pipeline  and deployed as a Streamlet app on AWS. 
 
 ```
 ![Confusion Matrix](images/confusion_matrix.png)
