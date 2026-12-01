@@ -159,6 +159,6 @@ Open the main notebook in `notebooks/` and run all cells.
 
 **Abhishek Jain**
 - GitHub: [@abhishekdigambarjain-code](https://github.com/abhishekdigambarjain-code)
-- LinkedIn: [add your link]
+- LinkedIn: [https://www.linkedin.com/in/abhishekdigambarjain/]
 
 ⭐ If you found this project useful, consider giving it a star!
